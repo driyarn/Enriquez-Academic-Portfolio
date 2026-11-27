@@ -2,11 +2,21 @@ const academicWorks = {
     activities: [
         { title: "Activity 1 - Comprehensive Report", file: "files/ENRIQUEZ, ADRIAN A. - Module-Activity-1.pdf" },
         { title: "Activity 2 - Interview Guide", file: "files/ENRIQUEZ, ADRIAN A. - Module-Activity-2.pdf" },
+        { title: "Certificate Day 1 Topic 1 - Human-Computer Interaction Fundamentals", file: "files/Day1Topic1.pdf" },
+        { title: "Certificate Day 1 Topic 2 - Design Thinking: Designing for People", file: "files/Day1Topic2.pdf" },
+        { title: "Certificate Day 1 Topic 3 - Evaluating User Satisfaction Through Usability Testing", file: "files/Day1Topic3.pdf" },
+        { title: "Certificate Day 1 Topic 4 - Neuroinclusive HCI in Higher Education", file: "files/Day1Topic4.pdf" },
+        { title: "Certificate Day 2 Topic 1 - Common Algorithm Design Strategies", file: "files/Day2Topic1.pdf" },
+        { title: "Certificate Day 2 Topic 2 - Measuring Algorithm Performance and Efficiency & Optimizing Code for Better Performance", file: "files/Day2Topic2.pdf" },
+        { title: "Certificate Day 2 Topic 3 - Performance Real-World Applications of Algorithms in Everyday Technology", file: "files/Day2Topic3.pdf" },
+        { title: "Certificate Day 2 Topic 4 - Graph Algorithms for Network Optimization: Theory and Applications", file: "files/Day2Topic4.pdf" },
     ],
     quizzes: [
         { title: "Quiz 1 - Emerging Technologies", file: "pngs/Quiz1.png" },
         { title: "Quiz 2 - Requirements Analysis & Unified Modeling Language", file: "pngs/Quiz2.png" },
         { title: "Quiz 3 - The SOLID Principles", file: "pngs/Quiz3.png" },
+        { title: "Quiz 4 - Software Review & Inspection", file: "pngs/Quiz4.png" },
+        { title: "Quiz 5 - Advanced Software Architecture and Design Principles", file: "pngs/Quiz5.png" },
         { title: "Long Quiz - Emerging Technologies, Requirements Analysis, SOLID Principles & Design Patterns", file: "pngs/LongQuiz.png" },
     ],
     examinations: [
