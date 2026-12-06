@@ -23,7 +23,9 @@ const academicWorks = {
         { title: "Midterms Examination", file: "pngs/Midterms.jpg" },
     ],
     projects: [
-        
+        { title: "Restaurant Reservation with Event Registration and Ticketing System Website", file: "https://restaurant-reservation-system-chi-six.vercel.app/" },
+        { title: "Github Repository of the System", file: "https://github.com/driyarn/restaurant-reservation-system" },
+        { title: "Compilation of the System Papers", file: "https://drive.google.com/drive/folders/1C5DfZ9Uz-cgwUWxo2n2IjKesqBdvjAFT?usp=sharing" },
     ]
 };
 
