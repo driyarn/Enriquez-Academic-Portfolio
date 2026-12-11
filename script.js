@@ -23,9 +23,11 @@ const academicWorks = {
         { title: "Midterms Examination", file: "pngs/Midterms.jpg" },
     ],
     projects: [
-        { title: "Restaurant Reservation with Event Registration and Ticketing System Website", file: "https://restaurant-reservation-system-chi-six.vercel.app/" },
-        { title: "Github Repository of the System", file: "https://github.com/driyarn/restaurant-reservation-system" },
-        { title: "Compilation of the System Papers", file: "https://drive.google.com/drive/folders/1C5DfZ9Uz-cgwUWxo2n2IjKesqBdvjAFT?usp=sharing" },
+        { title: "Krusty Krab Restaurant", file: "https://restaurant-reservation-system-chi-six.vercel.app/" },
+        { title: "Github Repository of the Krusty Krab Restaurant", file: "https://github.com/driyarn/restaurant-reservation-system" },
+        { title: "Compilation of Krusty Krab Restaurant System Papers", file: "https://drive.google.com/drive/folders/1C5DfZ9Uz-cgwUWxo2n2IjKesqBdvjAFT?usp=sharing" },
+        { title: "Krusty Krab Restaurant Faculty Quality Assurance Evaluation Form", file: "files/Evaluation Form.pdf" },
+        { title: "Krusty Krab Restaurant Project Evaluation & Grading Sheet Matrix", file: "files/Project Evaluation.pdf" },
     ]
 };
 
